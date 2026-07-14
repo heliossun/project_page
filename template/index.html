@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ============================================================
+       PAGE METADATA  (edit these for SEO / social sharing)
+  ============================================================ -->
+  <title>Project Title — A Short One-Line Description</title>
+  <meta name="description" content="Short description of your paper/project used by search engines and link previews.">
+  <meta name="keywords" content="keyword one, keyword two, keyword three">
+  <meta name="author" content="First Author, Second Author">
+
+  <!-- Open Graph (Facebook / LinkedIn / etc.) -->
+  <meta property="og:title" content="Project Title">
+  <meta property="og:description" content="Short description shown in link previews.">
+  <meta property="og:url" content="https://your-username.github.io/your-project/">
+  <meta property="og:image" content="static/images/og-preview.png">
+  <meta property="og:type" content="website">
+
+  <!-- Twitter / X card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Project Title">
+  <meta name="twitter:description" content="Short description shown in link previews.">
+  <meta name="twitter:image" content="static/images/og-preview.png">
+
+  <!-- Favicon (optional) -->
+  <link rel="icon" href="static/images/favicon.ico">
+
+  <!-- ============================================================
+       STYLES  (Bulma + icon fonts loaded from CDN)
+       To vendor these locally, see README "Working offline".
+  ============================================================ -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma-carousel@4.0.24/dist/css/bulma-carousel.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma-slider@2.0.5/dist/css/bulma-slider.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+</head>
+
+<body>
+
+  <!-- ============================================================
+       HERO: title, authors, affiliations, action buttons
+  ============================================================ -->
+  <section class="hero">
+    <div class="hero-body">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered">
+          <div class="column has-text-centered">
+
+            <h1 class="title is-1 publication-title">Your Paper Title Goes Here</h1>
+
+            <!-- Optional venue / conference badge -->
+            <h2 class="subtitle is-4 publication-venue">Conference / Journal Name, Year</h2>
+
+            <!-- AUTHORS: duplicate a <span class="author-block"> per author.
+                 The superscript number maps to the affiliations list below. -->
+            <div class="is-size-5 publication-authors">
+              <span class="author-block">
+                <a href="https://author-one-website.com">First Author</a><sup>1</sup>,
+              </span>
+              <span class="author-block">
+                <a href="https://author-two-website.com">Second Author</a><sup>1,2</sup>,
+              </span>
+              <span class="author-block">
+                <a href="https://author-three-website.com">Third Author</a><sup>2</sup>
+              </span>
+            </div>
+
+            <div class="is-size-5 publication-authors">
+              <span class="author-block"><sup>1</sup>First Affiliation</span>
+              <span class="author-block"><sup>2</sup>Second Affiliation</span>
+            </div>
+
+            <!-- Optional note (e.g. equal contribution / corresponding author) -->
+            <div class="is-size-6 publication-authors">
+              <span class="author-block"><sup>*</sup>Indicates equal contribution</span>
+            </div>
+
+            <!-- ACTION BUTTONS: delete any you don't need. -->
+            <div class="column has-text-centered">
+              <div class="publication-links">
+
+                <!-- Paper (PDF) -->
+                <span class="link-block">
+                  <a href="static/pdfs/paper.pdf" class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon"><i class="fas fa-file-pdf"></i></span>
+                    <span>Paper</span>
+                  </a>
+                </span>
+
+                <!-- arXiv -->
+                <span class="link-block">
+                  <a href="https://arxiv.org/abs/XXXX.XXXXX" class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon"><i class="ai ai-arxiv"></i></span>
+                    <span>arXiv</span>
+                  </a>
+                </span>
+
+                <!-- Code -->
+                <span class="link-block">
+                  <a href="https://github.com/your-username/your-project" class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon"><i class="fab fa-github"></i></span>
+                    <span>Code</span>
+                  </a>
+                </span>
+
+                <!-- Video -->
+                <span class="link-block">
+                  <a href="#video" class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon"><i class="fab fa-youtube"></i></span>
+                    <span>Video</span>
+                  </a>
+                </span>
+
+                <!-- Dataset -->
+                <span class="link-block">
+                  <a href="https://your-dataset-link.com" class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon"><i class="far fa-images"></i></span>
+                    <span>Data</span>
+                  </a>
+                </span>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TEASER: hero image or looping video
+  ============================================================ -->
+  <section class="hero teaser">
+    <div class="container is-max-desktop">
+      <div class="hero-body">
+        <!-- Option A: static image -->
+        <img src="static/images/teaser.png" alt="Teaser figure" class="teaser-media">
+
+        <!-- Option B: looping video (uncomment to use, and delete the img above)
+        <video class="teaser-media" autoplay muted loop playsinline>
+          <source src="static/videos/teaser.mp4" type="video/mp4">
+        </video>
+        -->
+
+        <h2 class="subtitle has-text-centered">
+          One-sentence caption describing the teaser figure or the key idea of your work.
+        </h2>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ABSTRACT
+  ============================================================ -->
+  <section class="section">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <h2 class="title is-3">Abstract</h2>
+          <div class="content has-text-justified">
+            <p>
+              Replace this text with your abstract. Keep it concise and focused on the
+              problem, your approach, and the key results. This paragraph inherits
+              justified text styling; you can add more paragraphs as needed.
+            </p>
+            <p>
+              A second paragraph can highlight the main contributions or takeaways.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       VIDEO  (YouTube embed)
+  ============================================================ -->
+  <section class="section" id="video">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <h2 class="title is-3">Video</h2>
+          <div class="publication-video">
+            <!-- Replace VIDEO_ID with your YouTube video id -->
+            <iframe src="https://www.youtube.com/embed/VIDEO_ID?rel=0"
+                    frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       METHOD / APPROACH  (text + figure)
+  ============================================================ -->
+  <section class="section">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column is-full-width">
+          <h2 class="title is-3">Method</h2>
+          <div class="content has-text-justified">
+            <p>
+              Describe your method here. Add figures inline with a caption using the
+              markup below.
+            </p>
+          </div>
+          <figure class="image">
+            <img src="static/images/method.png" alt="Method overview figure">
+            <figcaption class="has-text-centered">
+              Figure 1. Overview of the proposed approach.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       RESULTS CAROUSEL  (optional; powered by bulma-carousel)
+  ============================================================ -->
+  <section class="section">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column is-full-width">
+          <h2 class="title is-3 has-text-centered">Results</h2>
+          <div id="results-carousel" class="carousel results-carousel">
+            <div class="item">
+              <img src="static/images/result-1.png" alt="Result 1">
+              <p class="has-text-centered">Caption for result 1.</p>
+            </div>
+            <div class="item">
+              <img src="static/images/result-2.png" alt="Result 2">
+              <p class="has-text-centered">Caption for result 2.</p>
+            </div>
+            <div class="item">
+              <img src="static/images/result-3.png" alt="Result 3">
+              <p class="has-text-centered">Caption for result 3.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       BIBTEX
+  ============================================================ -->
+  <section class="section" id="bibtex">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3">BibTeX</h2>
+      <pre><code>@inproceedings{yourkey2025,
+  title     = {Your Paper Title Goes Here},
+  author    = {Author, First and Author, Second and Author, Third},
+  booktitle = {Conference / Journal Name},
+  year      = {2025}
+}</code></pre>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="columns is-centered">
+        <div class="column is-8 has-text-centered">
+          <p>
+            This website is licensed under a
+            <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">
+              Creative Commons Attribution-ShareAlike 4.0 International License</a>.
+          </p>
+          <p>
+            The layout is adapted from the
+            <a href="https://github.com/nerfies/nerfies.github.io">Nerfies</a> project page.
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       SCRIPTS
+  ============================================================ -->
+  <script src="https://cdn.jsdelivr.net/npm/bulma-carousel@4.0.24/dist/js/bulma-carousel.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bulma-slider@2.0.5/dist/js/bulma-slider.min.js"></script>
+  <script src="static/js/index.js"></script>
+
+</body>
+</html>

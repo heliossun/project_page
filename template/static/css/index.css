@@ -1,0 +1,155 @@
+/* ============================================================
+   Project page styles
+   Bulma provides the base; these rules customize spacing,
+   the hero, media, video embed, and carousel.
+   Edit the CSS variables below to rebrand quickly.
+============================================================ */
+
+:root {
+  --accent-color: #363636;        /* buttons, links accent */
+  --hero-bg: #ffffff;             /* hero background */
+  --max-content-width: 900px;     /* matches Bulma is-max-desktop feel */
+  --body-font: 'Google Sans', 'Noto Sans', 'Castoro', -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+  font-family: var(--body-font);
+}
+
+/* ---------- Hero / title ---------- */
+.hero {
+  background-color: var(--hero-bg);
+}
+
+.publication-title {
+  margin-bottom: 1rem !important;
+}
+
+.publication-venue {
+  color: #777;
+  margin-bottom: 1.5rem !important;
+}
+
+.publication-authors {
+  margin-bottom: 0.75rem;
+}
+
+.publication-authors a {
+  color: hsl(204, 86%, 40%);
+  text-decoration: none;
+}
+
+.publication-authors a:hover {
+  text-decoration: underline;
+}
+
+.author-block {
+  display: inline-block;
+  margin: 0 0.25rem;
+}
+
+/* ---------- Action buttons ---------- */
+.publication-links {
+  margin-top: 1.5rem;
+}
+
+.publication-links .link-block {
+  display: inline-block;
+  margin: 0.25rem;
+}
+
+.external-link.button {
+  background-color: var(--accent-color);
+  color: #fff;
+}
+
+.external-link.button:hover {
+  background-color: #000;
+  color: #fff;
+}
+
+/* ---------- Teaser ---------- */
+.teaser .hero-body {
+  padding-top: 0;
+  padding-bottom: 3rem;
+}
+
+.teaser-media {
+  display: block;
+  margin: 0 auto 1rem auto;
+  max-width: 100%;
+  border-radius: 6px;
+}
+
+.teaser .subtitle {
+  font-size: 1rem;
+  color: #555;
+  margin-top: 0.5rem;
+}
+
+/* ---------- Figures ---------- */
+figure.image img {
+  border-radius: 6px;
+}
+
+figure figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* ---------- Responsive YouTube embed (16:9) ---------- */
+.publication-video {
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.publication-video iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* ---------- BibTeX block ---------- */
+#bibtex pre {
+  background-color: #f5f5f5;
+  border-radius: 6px;
+  padding: 1.25rem;
+  overflow-x: auto;
+}
+
+#bibtex code {
+  background: none;
+  color: #363636;
+  white-space: pre;
+}
+
+/* ---------- Carousel ---------- */
+.results-carousel {
+  overflow: hidden;
+}
+
+.results-carousel .item {
+  margin: 0 0.5rem;
+  padding: 0.5rem;
+}
+
+.results-carousel .item img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  padding: 3rem 1.5rem;
+}
+
+.footer a {
+  color: hsl(204, 86%, 40%);
+}
